@@ -35,7 +35,7 @@ The application includes comprehensive information for various legal and governm
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/rohit-2059/legal-Task-Management.git
+git clone https://github.com/Yashwatts/documentation-pathway.git
 cd legal-Task-Management
 ```
 
@@ -116,15 +116,3 @@ The application supports various query formats:
 - "company registration" → Private Limited Company Registration
 - "apply for pan card" → PAN Card Application
 - "marriage registration" → Marriage Registration
-
-## Contributing
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-## License
-
-This project is open source and available under the [MIT License](LICENSE).
